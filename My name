@@ -1,0 +1,6 @@
+#include <stdio.h>
+
+int main() {
+    printf("My name is Gauri Musmade\n");
+    return 0;
+}
